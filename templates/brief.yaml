@@ -1,0 +1,18 @@
+audience: ""
+platform: ""
+word_count_target: ""
+pov: "third_limited"
+voice: "cinematic"
+tone: "tense"
+must_keep:
+  - plot_facts
+  - causality
+  - foreshadowing
+  - worldbuilding
+  - character_stance
+must_avoid:
+  - summary_ending
+  - authorial_explainer
+  - slogan_like_lines
+  - formulaic_ai_phrases
+notes: "Describe constraints, taboo content, and any must-hit beats."

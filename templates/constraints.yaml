@@ -1,0 +1,17 @@
+facts:
+  preserve: true
+  unclear_mark_only: true
+character:
+  ooc_forbidden: true
+plot:
+  new_events_forbidden: true
+  order_change: forbidden
+style:
+  show_dont_tell: true
+  avoid_summary_ending: true
+  dialogue_real_speech: true
+length:
+  keep_or_minor_adjust: true
+risk:
+  avoid_exaggeration: true
+  avoid_false_certainty: true
